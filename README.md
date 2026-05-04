@@ -1,5 +1,5 @@
 <div align="center">
-  👋 Hi, I'm **Nishchal Kumar** – CSE Student & Data Engineer from India.
+  👋 Hi, I'm **Nishchal** – CSE Student & Data Engineer from India.
 
 ## 🔭 About Me
 - 🎓 Computer Science & Engineering student.
