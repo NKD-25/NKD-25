@@ -3,7 +3,7 @@
 
 ## 🔭 About Me
 - 🎓 Computer Science & Engineering student.
-- 💼 Data Engineer Intern at **Digii Learn** – Completed ETL pipelines, analytics, and data processing projects.
+- 💼 Done Data Engineer Internship at **Digii Learn** – Completed ETL pipelines, analytics, and data processing projects.
 - 🚀 Skilled in full-stack dev (React, Node.js, Python, Java), AI/ML, cybersecurity, Web3, and hackathons.
 - 🏆 Competitive coder, AI app builder, automated trading algos, and low-cost northern India traveler.
 - ⚡ Interests: Advanced ML, blockchain security, growth marketing, F1 .
